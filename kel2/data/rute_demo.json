@@ -1,0 +1,23 @@
+{
+  "tarif": 3500,
+  "keterangan_tarif": "tarif flat per perjalanan (tidak tergantung jumlah halte, transit tidak menambah biaya), dipotong saat turun",
+  "catatan": "Contoh rute disederhanakan untuk simulasi; sesuaikan dengan data rute Tim 1. Halte dengan nama yang sama di dua koridor otomatis menjadi HALTE TRANSIT.",
+  "rute": [
+    {
+      "id": "K1",
+      "nama": "Koridor 1 Blok M - Kota",
+      "halte": ["Blok M", "GBK", "Dukuh Atas", "Bundaran HI", "Monas", "Harmoni", "Kota"]
+    },
+    {
+      "id": "K6",
+      "nama": "Koridor 6 Ragunan - Dukuh Atas",
+      "halte": ["Ragunan", "Pasar Minggu", "Kuningan Timur", "Latuharhary", "Dukuh Atas"]
+    }
+  ],
+  "bus": [
+    {"id": "BUS-01", "rute": "K1", "mulai": "Blok M", "kapasitas": 6},
+    {"id": "BUS-02", "rute": "K1", "mulai": "Kota", "kapasitas": 6},
+    {"id": "BUS-03", "rute": "K6", "mulai": "Ragunan", "kapasitas": 5}
+  ],
+  "kartu_demo": []
+}
