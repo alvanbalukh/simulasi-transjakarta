@@ -1,0 +1,115 @@
+==================================================
+BACA DULU - INFO BRT TRANSJAKARTA (KELOMPOK 3)
+Tugas UAS Struktur Data: Hirarki Zona & Penjadwalan Armada
+==================================================
+
+ANGGOTA KELOMPOK
+----------------
+1. Alvitari Magdalena Adifa   - 2506080076
+2. Adriana Halena Mangi       - 2506080081
+3. Abigail Margareth Pesi     - 2506080077
+4. Agan Stef Ndun             - 2506080072
+5. Hevy Addini Fonima Tafuli  - 2506080070
+
+Catatan: seluruh file kelompok ini diunggah oleh salah satu anggota
+mewakili kelompok. Kode dikerjakan bersama oleh semua anggota di atas.
+
+CARA MENJALANKAN
+1. Buka folder "project" di VS Code (File > Open Folder).
+2. Buka terminal (Ctrl+`), pastikan ada di folder project.
+3. Ketik:  python main.py
+
+Struktur folder:
+
+project/
+|-- main.py                  menu utama (Anggota 1)
+|-- transport_system.py      penghubung semua modul (Anggota 1)
+|-- demo_heap_brt.py         demo khusus jadwal bus (Anggota 4)
+|-- tes_heap_brt.py          tes otomatis MinHeap (Anggota 4)
+|-- docs/
+|   |-- BACA_DULU.txt        file ini
+|   |-- BACA_DULU_HEAP.txt   catatan Anggota 4
+|-- src/
+    |-- __init__.py          penanda package, biarkan kosong
+    |-- zone_tree.py         Multi-way Tree zona dan koridor (Anggota 2)
+    |-- integrasi_tree_brt.py  pembungkus tree untuk integrasi (Anggota 2)
+    |-- bfs_brt.py           BFS: traversal dan pencarian rute (Anggota 3)
+    |-- min_heap.py          Binary Min-Heap manual (Anggota 4)
+    |-- jadwal_heap_brt.py   jadwal bus terurut waktu tiba (Anggota 4)
+    |-- schedule.py          kelas FleetBus: ETA dan delay (Anggota 5)
+
+Catatan: folder __pycache__ dibuat otomatis oleh Python.
+Jangan dikirim atau di-commit.
+
+--------------------------------------------------
+ALUR DATA
+--------------------------------------------------
+zone_tree.py (Tree: Kota > Wilayah > Koridor > Halte)
+   |-- bfs_brt.py          membangun hubungan antarkoridor lewat halte sama
+   |-- jadwal_heap_brt.py  tiap koridor jadi 1 bus (FleetBus), masuk MinHeap
+transport_system.py menyatukan ketiganya, main.py menampilkan menunya.
+
+--------------------------------------------------
+PENJELASAN TIAP FILE
+--------------------------------------------------
+zone_tree.py
+  Data rute BRT dan kelas ZoneNode (pointer anak dan adik).
+  Fungsi: bangun_tree_brt, dfs_traversal, cari_node_by_nama.
+
+integrasi_tree_brt.py
+  Kelas ModulZonaBRT: ringkasan jumlah wilayah/koridor/halte,
+  daftar koridor yang melewati sebuah halte, tampilan peta zona.
+
+bfs_brt.py
+  Kelas ModulBFSBRT: BFS pada tree, membuat graf antarkoridor
+  (terhubung bila punya halte sama), mencari rute dengan pindah
+  koridor paling sedikit.
+
+min_heap.py
+  Min-Heap manual berbasis list (tanpa heapq). Bus dengan waktu
+  tiba (ETA) paling kecil selalu di posisi teratas.
+
+schedule.py
+  Kelas FleetBus. ETA = berangkat + ceil(jarak/kecepatan*60) + delay.
+  Method: hitung_eta, update_delay, format_jam.
+
+jadwal_heap_brt.py
+  Kelas ModulHeapBRT: memuat armada dari tree, memasukkannya ke heap,
+  menerapkan delay, memajukan jam, menampilkan tabel jadwal.
+
+transport_system.py
+  Kelas TransportSystem: tick, tambah_delay, cari_rute, info_bus,
+  cari_halte, reset.
+
+--------------------------------------------------
+MENU PROGRAM (main.py)
+--------------------------------------------------
+1. Lihat daftar wilayah, koridor, dan halte
+2. Jadwal bus terdekat
+3. Info satu koridor
+4. Cari koridor yang melewati sebuah halte
+5. Cari rute dan transit antar koridor
+6. Laporkan bus terlambat
+7. Majukan jam
+8. Kembali ke jam awal
+0. Keluar
+
+Contoh coba:
+- Menu 6: koridor 1, terlambat 10 menit -> urutan di menu 2 berubah.
+- Menu 5: dari 6A ke 6B -> rute ditemukan.
+- Menu 4: halte Kuningan.
+
+--------------------------------------------------
+TES DAN DEMO
+--------------------------------------------------
+python tes_heap_brt.py    -> mencetak "8 tes lolos" bila semua benar
+python demo_heap_brt.py   -> demo jadwal bus lengkap (untuk presentasi)
+
+--------------------------------------------------
+CATATAN DATA
+--------------------------------------------------
+Kode rute, trayek, wilayah, dan halte berasal dari tree Anggota 2.
+Jarak, kecepatan, dan jam berangkat dibuat dengan aturan tetap
+(estimasi untuk simulasi, bukan data resmi Transjakarta).
+Tidak semua koridor punya halte penghubung, jadi sebagian
+pencarian rute memang tidak menemukan jalur.
