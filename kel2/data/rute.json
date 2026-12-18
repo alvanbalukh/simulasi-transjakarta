@@ -1,0 +1,473 @@
+{
+  "tarif": 3500,
+  "keterangan_tarif": "tarif reguler; aturan lengkap (jam 05.00-07.00, layanan khusus, batas integrasi) di src/ticket/tarif.py",
+  "catatan": "Rute dibuat dari RUTE_BRT jalur halte (Kelompok 3) + SH2. Halte bernama sama di dua koridor otomatis menjadi HALTE TRANSIT.",
+  "rute": [
+    {
+      "id": "1",
+      "nama": "Koridor 1 Blok M - Kota",
+      "halte": [
+        "Blok M",
+        "CSW",
+        "Kota"
+      ]
+    },
+    {
+      "id": "2",
+      "nama": "Koridor 2 Pulo Gadung - Monumen Nasional",
+      "halte": [
+        "Pulo Gadung",
+        "Senen",
+        "Monumen Nasional"
+      ]
+    },
+    {
+      "id": "2A",
+      "nama": "Koridor 2A Pulo Gadung - Rawa Buaya",
+      "halte": [
+        "Pulo Gadung",
+        "Harmoni",
+        "Rawa Buaya"
+      ]
+    },
+    {
+      "id": "3",
+      "nama": "Koridor 3 Kalideres - Monumen Nasional Via Veteran",
+      "halte": [
+        "Kalideres",
+        "Veteran",
+        "Monumen Nasional"
+      ]
+    },
+    {
+      "id": "3F",
+      "nama": "Koridor 3F Kalideres - Senayan Bank Jakarta",
+      "halte": [
+        "Kalideres",
+        "Grogol",
+        "Senayan Bank Jakarta"
+      ]
+    },
+    {
+      "id": "3H",
+      "nama": "Koridor 3H Damai - Kota",
+      "halte": [
+        "Damai",
+        "Duri",
+        "Kota"
+      ]
+    },
+    {
+      "id": "4",
+      "nama": "Koridor 4 Pulo Gadung - Galunggung",
+      "halte": [
+        "Pulo Gadung",
+        "Matraman",
+        "Galunggung"
+      ]
+    },
+    {
+      "id": "4D",
+      "nama": "Koridor 4D Pulo Gadung - Kuningan",
+      "halte": [
+        "Pulo Gadung",
+        "Kuningan",
+        "Karet"
+      ]
+    },
+    {
+      "id": "5",
+      "nama": "Koridor 5 Kampung Melayu - Ancol",
+      "halte": [
+        "Kampung Melayu",
+        "Senen",
+        "Ancol"
+      ]
+    },
+    {
+      "id": "5C",
+      "nama": "Koridor 5C Cililitan - Juanda",
+      "halte": [
+        "Cililitan",
+        "Matraman",
+        "Juanda"
+      ]
+    },
+    {
+      "id": "6",
+      "nama": "Koridor 6 Ragunan - Galunggung",
+      "halte": [
+        "Ragunan",
+        "Kuningan",
+        "Galunggung"
+      ]
+    },
+    {
+      "id": "6A",
+      "nama": "Koridor 6A Ragunan - Balai Kota Via Kuningan",
+      "halte": [
+        "Ragunan",
+        "Kuningan",
+        "Balai Kota"
+      ]
+    },
+    {
+      "id": "6B",
+      "nama": "Koridor 6B Ragunan - Balai Kota Via Semanggi",
+      "halte": [
+        "Ragunan",
+        "Semanggi",
+        "Balai Kota"
+      ]
+    },
+    {
+      "id": "6V",
+      "nama": "Koridor 6V Ragunan - Senayan Bank Jakarta",
+      "halte": [
+        "Ragunan",
+        "Blok M",
+        "Senayan Bank Jakarta"
+      ]
+    },
+    {
+      "id": "7",
+      "nama": "Koridor 7 Kampung Melayu - Kampung Rambutan",
+      "halte": [
+        "Kampung Melayu",
+        "PGC",
+        "Kampung Rambutan"
+      ]
+    },
+    {
+      "id": "7F",
+      "nama": "Koridor 7F Kampung Rambutan - Juanda Via Cempaka Putih",
+      "halte": [
+        "Kampung Rambutan",
+        "Cempaka Putih",
+        "Juanda"
+      ]
+    },
+    {
+      "id": "8",
+      "nama": "Koridor 8 Lebak Bulus - Pasar Baru",
+      "halte": [
+        "Lebak Bulus",
+        "Pondok Indah",
+        "Pasar Baru"
+      ]
+    },
+    {
+      "id": "9",
+      "nama": "Koridor 9 Pinang Ranti - Pluit",
+      "halte": [
+        "Pinang Ranti",
+        "Cawang",
+        "Pluit"
+      ]
+    },
+    {
+      "id": "9A",
+      "nama": "Koridor 9A Cililitan - Grogol",
+      "halte": [
+        "Cililitan",
+        "Cawang",
+        "Grogol"
+      ]
+    },
+    {
+      "id": "9C",
+      "nama": "Koridor 9C Pinang Ranti - Bundaran Senayan",
+      "halte": [
+        "Pinang Ranti",
+        "Semanggi",
+        "Bundaran Senayan"
+      ]
+    },
+    {
+      "id": "9N",
+      "nama": "Koridor 9N Pinang Ranti - Simpang Cawang",
+      "halte": [
+        "Pinang Ranti",
+        "Halim",
+        "Simpang Cawang"
+      ]
+    },
+    {
+      "id": "10",
+      "nama": "Koridor 10 Tanjung Priok - Pgc",
+      "halte": [
+        "Tanjung Priok",
+        "Cempaka Putih",
+        "PGC"
+      ]
+    },
+    {
+      "id": "10H",
+      "nama": "Koridor 10H Tanjung Priok - Bundaran Senayan",
+      "halte": [
+        "Tanjung Priok",
+        "Kuningan",
+        "Bundaran Senayan"
+      ]
+    },
+    {
+      "id": "11",
+      "nama": "Koridor 11 Pulo Gebang - Kampung Melayu",
+      "halte": [
+        "Pulo Gebang",
+        "Klender",
+        "Kampung Melayu"
+      ]
+    },
+    {
+      "id": "12",
+      "nama": "Koridor 12 Pluit - Tanjung Priok",
+      "halte": [
+        "Pluit",
+        "Ancol",
+        "Tanjung Priok"
+      ]
+    },
+    {
+      "id": "13",
+      "nama": "Koridor 13 Ciledug - Tegal Mampang",
+      "halte": [
+        "Ciledug",
+        "CSW",
+        "Tegal Mampang"
+      ]
+    },
+    {
+      "id": "13B",
+      "nama": "Koridor 13B Puri Beta - Pancoran",
+      "halte": [
+        "Puri Beta",
+        "CSW",
+        "Pancoran"
+      ]
+    },
+    {
+      "id": "13E",
+      "nama": "Koridor 13E Puri Beta - Flyover Kuningan",
+      "halte": [
+        "Puri Beta",
+        "Kuningan",
+        "Flyover Kuningan"
+      ]
+    },
+    {
+      "id": "14",
+      "nama": "Koridor 14 Jakarta International Stadium - Senen",
+      "halte": [
+        "JIS",
+        "Sunter",
+        "Senen"
+      ]
+    },
+    {
+      "id": "L13E",
+      "nama": "Koridor L13E Puri Beta - Flyover Kuningan (Express)",
+      "halte": [
+        "Puri Beta",
+        "Flyover Kuningan"
+      ]
+    },
+    {
+      "id": "SH2",
+      "nama": "Koridor SH2 Blok M - Bandara Soekarno Hatta",
+      "halte": [
+        "Blok M",
+        "Bandara Soekarno Hatta"
+      ]
+    }
+  ],
+  "bus": [
+    {
+      "id": "BUS-1",
+      "rute": "1",
+      "mulai": "Blok M",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-2",
+      "rute": "2",
+      "mulai": "Pulo Gadung",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-2A",
+      "rute": "2A",
+      "mulai": "Pulo Gadung",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-3",
+      "rute": "3",
+      "mulai": "Kalideres",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-3F",
+      "rute": "3F",
+      "mulai": "Kalideres",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-3H",
+      "rute": "3H",
+      "mulai": "Damai",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-4",
+      "rute": "4",
+      "mulai": "Pulo Gadung",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-4D",
+      "rute": "4D",
+      "mulai": "Pulo Gadung",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-5",
+      "rute": "5",
+      "mulai": "Kampung Melayu",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-5C",
+      "rute": "5C",
+      "mulai": "Cililitan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-6",
+      "rute": "6",
+      "mulai": "Ragunan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-6A",
+      "rute": "6A",
+      "mulai": "Ragunan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-6B",
+      "rute": "6B",
+      "mulai": "Ragunan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-6V",
+      "rute": "6V",
+      "mulai": "Ragunan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-7",
+      "rute": "7",
+      "mulai": "Kampung Melayu",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-7F",
+      "rute": "7F",
+      "mulai": "Kampung Rambutan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-8",
+      "rute": "8",
+      "mulai": "Lebak Bulus",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-9",
+      "rute": "9",
+      "mulai": "Pinang Ranti",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-9A",
+      "rute": "9A",
+      "mulai": "Cililitan",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-9C",
+      "rute": "9C",
+      "mulai": "Pinang Ranti",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-9N",
+      "rute": "9N",
+      "mulai": "Pinang Ranti",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-10",
+      "rute": "10",
+      "mulai": "Tanjung Priok",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-10H",
+      "rute": "10H",
+      "mulai": "Tanjung Priok",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-11",
+      "rute": "11",
+      "mulai": "Pulo Gebang",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-12",
+      "rute": "12",
+      "mulai": "Pluit",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-13",
+      "rute": "13",
+      "mulai": "Ciledug",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-13B",
+      "rute": "13B",
+      "mulai": "Puri Beta",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-13E",
+      "rute": "13E",
+      "mulai": "Puri Beta",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-14",
+      "rute": "14",
+      "mulai": "JIS",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-L13E",
+      "rute": "L13E",
+      "mulai": "Puri Beta",
+      "kapasitas": 6
+    },
+    {
+      "id": "BUS-SH2",
+      "rute": "SH2",
+      "mulai": "Blok M",
+      "kapasitas": 6
+    }
+  ],
+  "kartu_demo": []
+}
