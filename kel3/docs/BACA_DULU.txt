@@ -4,12 +4,12 @@ Tugas UAS Struktur Data: Hirarki Zona & Penjadwalan Armada
 ==================================================
 
 ANGGOTA KELOMPOK
-----------------
-1. Alvitari Magdalena Adifa   - 2506080076
-2. Adriana Halena Mangi       - 2506080081
-3. Abigail Margareth Pesi     - 2506080077
-4. Agan Stef Ndun             - 2506080072
-5. Hevy Addini Fonima Tafuli  - 2506080070
+---------------
+1. Alvitari Magdalena Adifa    - 2506080076
+2. Adriana Halena Mangi        - 2506080081
+3. Abigail Margareth Pesi      - 2506080077
+4. Agan Stef Ndun              - 2506080072
+5. Hevy Addini Fonima Tafuli   - 2506080070
 
 Catatan: seluruh file kelompok ini diunggah oleh salah satu anggota
 mewakili kelompok. Kode dikerjakan bersama oleh semua anggota di atas.
