@@ -77,7 +77,7 @@ def cari_koridor_bfs(root, kode_rute):
 
 def bangun_graf_koridor(root):
     """
-    Membuat graf hubungan antarkoridor.
+   Membuat graf hubungan antarkoridor.
 
     Dua koridor dianggap terhubung apabila mempunyai
     minimal satu sub-halte dengan nama yang sama.
