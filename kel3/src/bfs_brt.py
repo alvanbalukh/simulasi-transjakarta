@@ -404,6 +404,6 @@ if __name__ == "__main__":
         print("Jalur tidak ditemukan berdasarkan data yang tersedia.")
 
     print("\n" + "=" * 55)
-    print("             PENGUJIAN BFS SELESAI")
+    print("PENGUJIAN BFS SELESAI")
     print("=" * 55)
 
